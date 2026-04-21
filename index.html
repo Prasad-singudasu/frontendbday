@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Chinni ❣️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ── Loader ─────────────────────────────────────────────────────────── -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-cake">🎂</div>
+      <div class="loader-text">Preparing something special...</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ── Intro Page ─────────────────────────────────────────────────────── -->
+  <div id="intro-page">
+    <div id="intro-particles"></div>
+    <div class="intro-card">
+
+      <div id="step-smile" style="display:flex;flex-direction:column;align-items:center;gap:1.5rem;">
+        <div class="smile-word">
+          <span class="s-letter">S</span>
+          <span class="s-letter">m</span>
+          <span class="s-letter">i</span>
+          <span class="s-letter">l</span>
+          <span class="s-letter">e</span>
+        </div>
+        <p class="smile-sub" id="smile-subtext">If you smile, then click the button 😊</p>
+        <button class="click-btn" id="click-me-btn">Click Me ✨</button>
+      </div>
+
+      <div id="step-animate" style="display:none;flex-direction:column;align-items:center;gap:1.5rem;">
+        <div class="smile-word">
+          <span id="smile-typed-2"></span><span class="smile-cursor-2">once  again smile</span>
+        </div>
+        <p class="smile-sub" id="smile-subtext-2">Now click to see the magic! 🎉</p>
+        <button class="click-btn" id="click-me-btn-2">Click Me Again ✨</button>
+      </div>
+
+      <div id="step-emoji" style="display:none;flex-direction:column;align-items:center;gap:1.5rem;">
+        <div class="big-emoji" id="anim-emoji">🙂</div>
+        <p class="anim-text" id="anim-text"></p>
+      </div>
+
+      <div id="step-start" style="display:none;flex-direction:column;align-items:center;gap:1.2rem;">
+        <div class="final-emoji">😇</div>
+        <h2 class="final-heading">You're already making this day special!</h2>
+        <p class="final-sub">Ready to see something beautiful? 🌸</p>
+        <button class="start-btn" id="start-btn">Start Journey 🚀</button>
+      </div>
+
+    </div>
+  </div>
+ <audio id="bg-music" src="/assets/song.mp3" loop></audio>
+
+  <!-- ── Custom Cursor ──────────────────────────────────────────────────── -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <div id="particles-container"></div>
+
+  <!-- ── Main Site ──────────────────────────────────────────────────────── -->
+  <div id="main-site" class="hidden-site">
+
+    <nav id="navbar">
+      <div class="nav-brand">🎂 Birthday</div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#message">Message</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#" id="nav-cake-btn">🎂 Cut Cake</a>
+      </div>
+      <div class="nav-controls">
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+        <button id="music-toggle"><i class="fas fa-music"></i></button>
+      </div>
+    </nav>
+
+    <!-- ── Hero ─────────────────────────────────────────────────────────── -->
+    <section id="hero">
+      <div class="hero-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+      </div>
+      <div class="orbit orbit-1"><span class="orbit-icon">🌸</span></div>
+      <div class="orbit orbit-2"><span class="orbit-icon">⭐</span></div>
+      <div class="orbit orbit-3"><span class="orbit-icon">💖</span></div>
+      <div class="hero-side left-side">
+        <span class="side-emoji s1">🎈</span>
+        <span class="side-emoji s2">💕</span>
+        <span class="side-emoji s3">🌺</span>
+      </div>
+      <div class="hero-side right-side">
+        <span class="side-emoji s4">🎀</span>
+        <span class="side-emoji s5">✨</span>
+        <span class="side-emoji s6">🦋</span>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge"><span class="badge-pulse"></span>🎉 Today is your special day!</div>
+        <div class="hero-emoji-row">
+          <span class="h-emoji">🎈</span><span class="h-emoji">🎉</span>
+          <span class="h-emoji">🎂</span><span class="h-emoji">🎉</span>
+          <span class="h-emoji">🎈</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-title-line1">Happy Birthday</span>
+          <span class="friend-name" id="hero-friend-name">Chinni</span>
+          <span class="hero-heart">❣️</span>
+        </h1>
+        <p class="hero-subtitle" id="typed-text"></p>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="stat-icon">💖</div><div class="stat-text">Loved</div></div>
+          <div class="stat-sep">✦</div>
+          <div class="hero-stat"><div class="stat-icon">✨</div><div class="stat-text">Cherished</div></div>
+          <div class="stat-sep">✦</div>
+          <div class="hero-stat"><div class="stat-icon">🌟</div><div class="stat-text">Celebrated</div></div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#message" class="btn btn-primary">Read My Message 💌</a>
+          <a href="#gallery" class="btn btn-secondary">View Memories 📸</a>
+          <button class="btn btn-wish" id="wish-btn">See My Wishes 🎁</button>
+        </div>
+      </div>
+      <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+    </section>
+
+    <!-- ── Wishes Overlay ────────────────────────────────────────────────── -->
+    <div id="wishes-overlay">
+      <div class="wishes-bg"></div>
+      <div class="wishes-box">
+        <button class="wishes-close" id="wishes-close"><i class="fas fa-times"></i></button>
+        <div class="wishes-top">
+          <div class="wishes-cake">🎂</div>
+          <h2 class="wishes-title">My Wishes For You</h2>
+          <p class="wishes-sub">Chinni ❣️</p>
+        </div>
+        <div class="wishes-list">
+          <div class="wish-card" style="--i:0"><span class="wish-icon">🌟</span><p>May every single day of your life be filled with joy, laughter, and endless happiness!</p></div>
+          <div class="wish-card" style="--i:1"><span class="wish-icon">💖</span><p>May you always be surrounded by people who love you as deeply as you deserve.</p></div>
+          <div class="wish-card" style="--i:2"><span class="wish-icon">✨</span><p>May all your dreams come true one by one — you deserve every beautiful thing!</p></div>
+          <div class="wish-card" style="--i:3"><span class="wish-icon">🌸</span><p>May this year bring you new adventures, beautiful memories, and breathtaking moments.</p></div>
+          <div class="wish-card" style="--i:4"><span class="wish-icon">🎀</span><p>May your smile never fade — the world is so much brighter when you smile, Chinni!</p></div>
+          <div class="wish-card" style="--i:5"><span class="wish-icon">🦋</span><p>May you always know how special and truly wonderful you are. Happy Birthday! 🎂</p></div>
+        </div>
+        <div class="wishes-footer">
+          <span class="wishes-hearts">💕 💖 💕</span>
+          <p>With all my love, always ❣️</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Music Player ──────────────────────────────────────────────────── -->
+    <div id="music-player" class="glass-card">
+      <div class="music-info">
+        <div class="music-disc" id="music-disc">🎵</div>
+        <div>
+          <div class="music-title">Birthday Song</div>
+          <div class="music-artist">For You ♥</div>
+        </div>
+      </div>
+      <div class="music-controls">
+        <button id="play-pause-btn"><i class="fas fa-play"></i></button>
+      </div>
+      <div class="music-progress">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <span id="music-time">0:00</span>
+      </div>
+      <audio id="bg-music" loop>
+        <source src="assets/music/birthday.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+
+    <!-- ── Gallery Page ──────────────────────────────────────────────────── -->
+    <section id="gallery">
+
+      <!-- bg blobs -->
+      <div class="gallery-blobs">
+        <div class="gb gb-1"></div>
+        <div class="gb gb-2"></div>
+        <div class="gb gb-3"></div>
+      </div>
+
+      <div class="section-header">
+        <div class="gallery-badge">📸 Our Story</div>
+        <h2 class="section-title">Memory Gallery</h2>
+        <p class="section-subtitle">Every photo holds a thousand feelings 💕</p>
+      </div>
+
+      <!-- Upload Card -->
+      <div class="gallery-upload-card" id="upload-area">
+        <div class="upload-glow"></div>
+        <div class="upload-inner">
+          <div class="upload-icon-wrap">
+            <span class="upload-big-icon">📷</span>
+            <div class="upload-pulse-ring"></div>
+          </div>
+          <h3 class="upload-title">Add a Memory ✨</h3>
+          <p class="upload-desc">Drop your photo here or <label for="file-input" class="upload-label">browse files</label></p>
+          <input type="file" id="file-input" accept="image/*" multiple hidden />
+          <input type="text" id="caption-input" placeholder="Write a caption... 💬" class="caption-input" />
+          <button class="btn btn-primary" id="upload-btn"><i class="fas fa-cloud-upload-alt"></i> Upload Photo</button>
+        </div>
+      </div>
+
+      <!-- Photo count -->
+      <div class="gallery-meta" id="gallery-meta" style="display:none;">
+        <span id="photo-count">0</span> beautiful memories 💕
+      </div>
+
+      <!-- Grid -->
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-empty" id="gallery-empty">
+          <div class="empty-emoji">🖼️</div>
+          <p>No memories yet — upload your first photo! 💕</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── Modal ────────────────────────────────────────────────────────── -->
+    <div id="modal" class="modal">
+      <div class="modal-overlay" id="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+        <img id="modal-img" src="" alt="Memory" />
+        <p id="modal-caption"></p>
+      </div>
+    </div>
+
+    <!-- ── Message ──────────────────────────────────────────────────────── -->
+    <section id="message">
+      <div class="section-header">
+        <h2 class="section-title">A Message From My Heart 💌</h2>
+        <p class="section-subtitle">Words that come straight from the soul</p>
+      </div>
+      <div class="message-container glass-card">
+        <div class="message-decoration">💕</div>
+        <p class="special-message" id="special-message-text">Loading...</p>
+        <div class="message-decoration">💕</div>
+        <div class="message-signature">— With all my love, <span id="your-name-display">Chinna✨</span> 🌸</div>
+      </div>
+    </section>
+
+    <!-- ── Timeline ─────────────────────────────────────────────────────── -->
+    <section id="timeline">
+      <div class="section-header">
+        <h2 class="section-title">Our Journey Together 🌟</h2>
+        <p class="section-subtitle">Milestones that made us, us</p>
+      </div>
+      <div class="timeline-container" id="timeline-container"></div>
+    </section>
+
+    <!-- ── Surprise ─────────────────────────────────────────────────────── -->
+    <section id="surprise">
+      <div class="surprise-content glass-card">
+        <h2>A Little Surprise For You 🎁</h2>
+        <p>Click the button below for something special...</p>
+        <button class="btn btn-surprise" id="surprise-btn"><span>Open Your Gift</span> 🎁</button>
+        <div class="surprise-message" id="surprise-message">
+          <div class="surprise-emoji">🌟✨💖🎊🥳</div>
+          <h3>You Are Absolutely Amazing!</h3>
+          <p>The world is a better place because YOU are in it. Never stop shining! 🌸🎂💕</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ───────────────────────────────────────────────────────── -->
+    <footer id="footer">
+      <div class="footer-hearts">💕 💖 💕</div>
+      <p class="footer-text">Made with <span class="heart-beat">❤️</span> by <span id="footer-name">Chinna✨</span></p>
+      <p class="footer-sub">Happy Birthday, <span id="footer-friend-name">Chinni</span> ❣️ May all your dreams come true ✨</p>
+      <div class="footer-hearts">🎈 🎉 🎈</div>
+    </footer>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- ── Cake Cutting Popup ──────────────────────────────────────────── -->
+    <div id="cake-popup">
+      <div class="cpop-bg"></div>
+      <canvas id="cake-confetti"></canvas>
+
+      <div class="cpop-box">
+        <button class="cpop-close" id="cake-popup-close"><i class="fas fa-times"></i></button>
+
+        <!-- PHASE 1 -->
+        <div id="phase-cake">
+          <p class="cpop-step-label">Step 1 of 3</p>
+          <h2 class="cpop-title">🎂 Cut the Cake!</h2>
+          <p class="cpop-sub">Click the knife to slice it, Chinni ❣️</p>
+
+          <!-- 3D Cake -->
+          <div class="cake3d-scene">
+            <!-- Candles -->
+            <div class="candles-row">
+              <div class="candle"><div class="flame"><div class="fi"></div></div><div class="cb c1"></div></div>
+              <div class="candle"><div class="flame"><div class="fi"></div></div><div class="cb c2"></div></div>
+              <div class="candle"><div class="flame"><div class="fi"></div></div><div class="cb c3"></div></div>
+              <div class="candle"><div class="flame"><div class="fi"></div></div><div class="cb c4"></div></div>
+              <div class="candle"><div class="flame"><div class="fi"></div></div><div class="cb c5"></div></div>
+            </div>
+            <!-- Cake layers -->
+            <div class="cake3d" id="cake3d">
+              <div class="cake-layer l1">
+                <div class="layer-top"></div>
+                <div class="layer-front"></div>
+                <div class="layer-side"></div>
+              </div>
+              <div class="cake-layer l2">
+                <div class="layer-top"></div>
+                <div class="layer-front">Happy Birthday Chinni ❣️</div>
+                <div class="layer-side"></div>
+              </div>
+              <div class="cake-layer l3">
+                <div class="layer-top"></div>
+                <div class="layer-front"></div>
+                <div class="layer-side"></div>
+              </div>
+              <div class="cake-plate3d"></div>
+              <!-- Slice cut out -->
+              <div class="cake-slice" id="cake-slice"></div>
+            </div>
+            <!-- Knife -->
+            <button class="knife3d" id="knife-btn">
+              <div class="knife-handle"></div>
+              <div class="knife-blade">🔪</div>
+              <span class="knife-tap">Tap to Cut!</span>
+            </button>
+          </div>
+
+          <div class="cpop-hint" id="cake-hint">Click the 🔪 knife to cut!</div>
+          <div class="cpop-hint hidden" id="blow-hint">💨 Click each candle to blow it out!</div>
+        </div>
+
+        <!-- PHASE 2 -->
+        <div id="phase-gift" class="hidden">
+          <p class="cpop-step-label">Step 3 of 3</p>
+          <h2 class="cpop-title">🎁 Your Surprise!</h2>
+          <p class="cpop-sub">Something special is waiting for you ✨</p>
+          <div class="gift3d" id="gift3d">
+            <div class="gift-lid3d" id="gift-lid3d">
+              <div class="lid-top"></div>
+              <div class="lid-front"></div>
+              <div class="lid-side"></div>
+              <div class="lid-ribbon-h"></div>
+              <div class="lid-ribbon-v"></div>
+            </div>
+            <div class="gift-body3d">
+              <div class="gbody-top"></div>
+              <div class="gbody-front"></div>
+              <div class="gbody-side"></div>
+              <div class="gbody-ribbon-h"></div>
+              <div class="gbody-ribbon-v"></div>
+            </div>
+            <div class="gift-bow3d">🎀</div>
+          </div>
+          <div class="cpop-hint" id="gift-hint">👆 Click the gift box to open!</div>
+          <div class="gift-msg hidden" id="gift-msg">
+            <div class="gift-msg-emojis">🎉💖✨🌟🎂</div>
+            <h3 class="gift-msg-title">You Are My Everything!</h3>
+            <p class="gift-msg-text">The greatest gift I can give you is this — my promise to always be there for you, to celebrate every moment, and to cherish our friendship forever. You mean the world to me, Chinni! 💕✨</p>
+            <button class="btn btn-primary" id="cake-done-btn">Enter the Celebration 🎈</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end main-site -->
+
+  <script src="app.js"></script>
+</body>
+</html>
